@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.vite/
+*.log
+.DS_Store
+.env.local
+.env.*.local
+coverage/
+*.tsbuildinfo
+
+# Internal build-orchestration artifact (not part of the product)
+.uktriscan-build.workflow.js
+.claude/

@@ -1,0 +1,25 @@
+{
+  "name": "uk-triscan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UK-TRIScan — AI-style Tax Revenue Intelligence & fake-ITC fraud-detection dashboard for the Government of Uttarakhand State Tax Department (synthetic pitch demo).",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail -n SERVER,CLIENT -c blue,green \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w server && npm run build -w client",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "start": "npm run dev",
+    "preview": "npm run preview -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
