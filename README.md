@@ -20,6 +20,12 @@ graph, and an interactive investigation worklist.
 
 ---
 
+> 📘 **New to the project? Read the [UK-TRIScan Project Explainer](docs/UK-TRIScan-Project-Explainer.md)** —
+> a plain-English guide to the problem, the solution, the business case, and how
+> it works (written so you can explain it to anyone, technical or not).
+
+---
+
 ## What's inside
 
 - **Command Dashboard** — KPI tiles (registered taxpayers, high-risk entities,
